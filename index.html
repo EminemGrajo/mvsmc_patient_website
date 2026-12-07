@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#075b2b">
+  <title>Patient Information | Manuel V. Santiago Medical Center</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <img class="logo" src="assets/mvsmc-logo.jfif" alt="Manuel V. Santiago Medical Center logo">
+      <p class="eyebrow">SAN FRANCISCO BRANCH</p>
+      <h1>Manuel V. Santiago<br>Medical Center</h1>
+      <p class="tagline">Patient Information &amp; Medical History Form</p>
+      <a class="hero-button" href="#patient-form">Fill Out Patient Form</a>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <section class="intro-card">
+      <span class="section-kicker">WELCOME</span>
+      <h2>Patient Registration</h2>
+      <p>Please provide the required information clearly and accurately. Fields marked with an asterisk (*) are required.</p>
+      <div class="notice"><strong>Privacy reminder:</strong> Please complete this form in a private place. This demonstration website does not transmit or save patient information to the hospital.</div>
+    </section>
+
+    <form id="patient-form" class="form-card">
+      <div class="form-heading">
+        <div>
+          <span class="section-kicker">01 / PERSONAL DETAILS</span>
+          <h2>Patient Information</h2>
+        </div>
+        <span class="form-mark">MVSMC</span>
+      </div>
+
+      <div class="grid two">
+        <label>Date <span>*</span><input type="date" name="date" required></label>
+        <label>Time<input type="time" name="time"></label>
+      </div>
+
+      <fieldset>
+        <legend>Full Name <span>*</span></legend>
+        <div class="grid three">
+          <label>First Name<input type="text" name="firstName" autocomplete="given-name" required></label>
+          <label>Middle Name<input type="text" name="middleName" autocomplete="additional-name"></label>
+          <label>Last Name<input type="text" name="lastName" autocomplete="family-name" required></label>
+        </div>
+      </fieldset>
+
+      <label>Address <span>*</span><textarea name="address" rows="2" autocomplete="street-address" required></textarea></label>
+
+      <div class="grid three">
+        <label>Birthdate <span>*</span><input type="date" name="birthdate" id="birthdate" required></label>
+        <label>Age<input type="number" name="age" id="age" min="0" max="125" inputmode="numeric"></label>
+        <label>Gender
+          <select name="gender">
+            <option value="">Select gender</option>
+            <option>Female</option><option>Male</option><option>Prefer not to say</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="grid two">
+        <label>Civil Status
+          <select name="civilStatus">
+            <option value="">Select status</option>
+            <option>Single</option><option>Married</option><option>Widowed</option><option>Separated</option>
+          </select>
+        </label>
+        <label>Contact Number <span>*</span><input type="tel" name="contact" autocomplete="tel" placeholder="09XXXXXXXXX" required></label>
+      </div>
+
+      <hr>
+      <div class="form-heading">
+        <div>
+          <span class="section-kicker">02 / HEALTH BACKGROUND</span>
+          <h2>History of Patient</h2>
+        </div>
+        <span class="number-icon">+</span>
+      </div>
+      <p class="helper">Check all conditions that apply.</p>
+      <div class="conditions">
+        <label class="check"><input type="checkbox" name="history" value="Diabetes Mellitus"> Diabetes Mellitus</label>
+        <label class="check"><input type="checkbox" name="history" value="Heart Disease"> Heart Disease</label>
+        <label class="check"><input type="checkbox" name="history" value="Asthma"> Asthma</label>
+        <label class="check"><input type="checkbox" name="history" value="Hypertension"> Hypertension</label>
+        <label class="check"><input type="checkbox" name="history" value="Food/Drug Allergy"> Allergy to Foods/Drugs</label>
+        <label class="check"><input type="checkbox" name="history" value="None"> None of the above</label>
+      </div>
+      <label>Other medical condition or allergy<textarea name="otherHistory" rows="2" placeholder="Please specify, if any"></textarea></label>
+
+      <hr>
+      <div class="form-heading">
+        <div>
+          <span class="section-kicker">03 / CLINICAL MEASUREMENTS</span>
+          <h2>Vital Signs</h2>
+        </div>
+        <span class="number-icon">♥</span>
+      </div>
+      <div class="grid three">
+        <label>BP<input type="text" name="bp" placeholder="e.g. 120/80"></label>
+        <label>PR<input type="number" name="pr" placeholder="bpm"></label>
+        <label>RR<input type="number" name="rr" placeholder="breaths/min"></label>
+        <label>Temperature<input type="number" name="temperature" step="0.1" placeholder="°C"></label>
+        <label>Weight<input type="number" name="weight" step="0.1" placeholder="kg"></label>
+        <label>LMP<input type="date" name="lmp"></label>
+      </div>
+
+      <hr>
+      <div class="form-heading">
+        <div>
+          <span class="section-kicker">04 / CONSULTATION</span>
+          <h2>Chief Complaint &amp; Medication</h2>
+        </div>
+        <span class="number-icon">+</span>
+      </div>
+      <label>Chief Complaint (CC)<textarea name="chiefComplaint" rows="4" placeholder="Describe the main reason for consultation..."></textarea></label>
+      <label>Medications Taken<textarea name="medications" rows="3" placeholder="List current or recently taken medications, if any..."></textarea></label>
+
+      <div class="form-actions">
+        <button type="reset" class="button secondary">Clear Form</button>
+        <button type="button" class="button primary" id="print-button">Print / Save as PDF</button>
+      </div>
+      <p class="form-footnote">For hospital staff: verify all entries and record clinical measurements according to facility procedures.</p>
+    </form>
+  </main>
+
+  <footer>
+    <img src="assets/mvsmc-logo.jfif" alt="" class="footer-logo">
+    <p><strong>Manuel V. Santiago Medical Center</strong></p>
+    <p>San Francisco Branch</p>
+    <small>Patient Information Website · Static Demo</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
